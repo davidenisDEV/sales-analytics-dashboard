@@ -1,0 +1,31 @@
+# --- Dependências do Backend (Python) ---
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Variáveis de Ambiente e Segredos (CRÍTICO) ---
+.env
+backend/.env
+frontend/.env.local
+frontend/.env
+
+# --- Dependências do Frontend (Node.js) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# --- Arquivos de Dados Locais ---
+*.csv
+*.xlsx
+backend/*.csv
+
+# --- Logs e Arquivos de Sistema ---
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
