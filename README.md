@@ -1,113 +1,67 @@
-
 # 📊 Sales Analytics Dashboard
 
-> Uma solução Fullstack de Inteligência de Negócios (BI) para varejo, focada na transformação de dados brutos em insights estratégicos de vendas.
+> A Fullstack Business Intelligence (BI) solution for retail, focused on transforming raw data into strategic sales insights.
 
-![Status do Projeto](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow)
+![Project Status](https://img.shields.io/badge/Status-In_Development-yellow)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Next.js](https://img.shields.io/badge/Next.js-14-black)
 ![Supabase](https://img.shields.io/badge/Database-PostgreSQL-blue)
 
-## 💼 Visão de Negócio
+## 💼 Business Value
 
-Em um cenário de varejo competitivo, dados dispersos em planilhas não geram valor. Este projeto centraliza o processamento de grandes volumes de vendas para responder perguntas críticas de negócio:
+In a competitive retail landscape, scattered spreadsheet data offers little value. This project centralizes the processing of high-volume sales data to answer critical business questions:
 
-1.  **Qual é a margem de lucro real da operação?**
-2.  **Quais são os horários de pico para otimizar a escala de funcionários?**
-3.  **Quais categorias de produtos impulsionam o faturamento?**
+1.  **What is the operation's real profit margin?**
+2.  **What are the peak hours to optimize staff scheduling?**
+3.  **Which product categories drive revenue?**
 
-A aplicação simula um ambiente corporativo onde arquivos CSV (exportados de sistemas legados/ERPs) são processados via ETL (Python) e visualizados em tempo real em um Dashboard interativo.
+The application simulates a corporate environment where CSV files (exported from legacy systems/ERPs) are processed via ETL (Python) and visualized in real-time on an interactive Dashboard.
 
-## 🛠️ Stack Tecnológica
+## 🛠️ Tech Stack
 
-O projeto foi construído utilizando uma arquitetura moderna e escalável:
+Built with a modern, scalable architecture:
 
-### Backend (Processamento e API)
--   **FastAPI (Python):** Escolhido pela alta performance e suporte a tipagem assíncrona.
--   **Pandas:** Utilizado para ETL (Extract, Transform, Load), limpeza de dados e cálculos estatísticos complexos (agrupamentos, séries temporais).
--   **SQLAlchemy:** ORM para interação segura e orientada a objetos com o banco de dados.
+### Backend (Processing & API)
+-   **FastAPI (Python):** Selected for high performance and asynchronous typing support.
+-   **Pandas:** Used for ETL (Extract, Transform, Load), data cleaning, and complex statistical calculations (grouping, time series).
+-   **SQLAlchemy:** ORM for secure, object-oriented database interaction.
 
 ### Database
--   **Supabase (PostgreSQL):** Banco relacional robusto hospedado na nuvem.
+-   **Supabase (PostgreSQL):** Robust, cloud-hosted relational database.
 
-### Frontend (Visualização)
--   **Next.js 14 (React):** Framework para renderização otimizada e App Router.
--   **Tailwind CSS:** Estilização moderna e responsiva.
--   **Recharts:** Biblioteca de gráficos composta para visualização de dados.
--   **Axios:** Integração Cliente-Servidor.
-
----
-
-## 🚀 Funcionalidades Principais
-
--   **Upload & ETL de Dados:** Processamento de arquivos `.csv` com validação automática de dados no backend.
--   **Cálculo Automático de KPIs:**
-    -   Faturamento Bruto.
-    -   Lucro Líquido (Venda - Custo).
-    -   Margem de Lucro (%).
--   **Análise Temporal:** Gráfico de área identificando horários de maior volume de vendas.
--   **Segmentação:** Gráfico de pizza interativo para distribuição de vendas por categoria.
+### Frontend (Visualization)
+-   **Next.js 14 (React):** Framework for optimized rendering and App Router.
+-   **Tailwind CSS:** Modern, responsive styling.
+-   **Recharts:** Composable charting library for data visualization.
+-   **Axios:** Client-Server integration.
 
 ---
 
-## ⚙️ Como Executar o Projeto Localmente
+## 🚀 Key Features
 
-### Pré-requisitos
+-   **Data Upload & ETL:** `.csv` file processing with automatic backend data validation.
+-   **Automated KPI Calculation:**
+    -   Gross Revenue.
+    -   Net Profit (Sales - Cost).
+    -   Profit Margin (%).
+-   **Temporal Analysis:** Area chart identifying peak sales volume hours.
+-   **Segmentation:** Interactive pie chart for sales distribution by category.
+
+---
+
+## ⚙️ How to Run Locally
+
+### Prerequisites
 -   Python 3.10+
 -   Node.js 18+
--   Conta no Supabase (ou banco PostgreSQL local)
+-   Supabase account (or local PostgreSQL)
 
-### 1. Configuração do Backend
+### 1. Backend Setup
 ```bash
 cd backend
 python -m venv venv
-# Ativar venv:
+# Activate venv:
 # Windows: venv\Scripts\activate
 # Linux/Mac: source venv/bin/activate
 
 pip install -r requirements.txt
-
-
-Configuração do Banco (.env):
-Crie um arquivo .env dentro da pasta backend com sua string de conexão:
-
-Snippet de código
-
-
-DATABASE_URL=postgresql://usuario:senha@host:porta/database
-
-
-(Nota: Se sua senha tiver caracteres especiais, certifique-se de codificá-los para URL).
-###Rodar a API:
-
-```bash
-uvicorn main:app --reload
-
-
-
-A API estará disponível em http://127.0.0.1:8000.
-###2. Configuração do Frontend
-Em um novo terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-
-
-O Dashboard abrirá em http://localhost:3000.
-📈 Usabilidade na Empresa (Cenário de Uso)
-O Gerente acessa o sistema ao final do expediente.
-Realiza o Upload da planilha de vendas do dia exportada do caixa.
-O sistema processa milhares de linhas em segundos.
-Decisão: O gerente observa no gráfico que as vendas explodem entre 18h e 20h, mas caem drasticamente às 21h.
-Ação: Ele ajusta a escala da equipe, colocando mais atendentes no início da noite e reduzindo custos no final.
-###🔮 Melhorias Futuras
-[ ] Implementação de Login/Auth com NextAuth.
-[ ] Geração de relatórios em PDF.
-[ ] Integração com IA (OpenAI) para "Insights em Texto" automáticos sobre os dados.
-[ ] Filtros de data (Hoje, Últimos 7 dias, Mês).
-###👨‍💻 Autor
-Desenvolvido por [Seu Nome]
-LinkedIn
-GitHub
