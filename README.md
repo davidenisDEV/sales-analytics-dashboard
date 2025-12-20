@@ -37,14 +37,14 @@ Once logged in, the user accesses a personalized dashboard.
 Data is useless if not shared. The system allows exporting PDF reports and sending executive summaries via WhatsApp.
 | Export Options | WhatsApp Message Received |
 |:---:|:---:|
-| ![Export Modal](./print/7-export-modal.png) | ![WhatsApp](./print/8-whatsapp-msg.png) |
+| ![Export Modal](./print/7-export-modal.png)(./print/71-export-modal.png)(./print/72-export-modal.png) | ![WhatsApp](./print/8-whatsapp-msg.png) |
 > *The system formats a business summary and opens the WhatsApp API to send it to the registered number.*
 
 ### 4. User Profile & Customization
 Users can manage their account, update their WhatsApp number for reports, and toggle themes.
-| Profile Settings | Dark/Light Mode |
+| Profile Settings 
 |:---:|:---:|
-| ![Profile](./print/9-profile-edit.png) | ![Dark Mode](./print/10-dark-mode.png) |
+| ![Profile](./print/9-profile-edit.png) |
 
 ---
 
